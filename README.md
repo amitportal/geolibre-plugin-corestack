@@ -195,7 +195,7 @@ npm test                   # Run 23 unit, hydrology, analytics & marketplace sec
 
 ## Author, License & Community Data Governance
 
-- **Author:** Amit Kumar
-- **Plugin code:** MIT License
+- **Author:** Amit Kumar (`k.a.m.i.t@protonmail.com`)
+- **Plugin code:** GNU Affero General Public License v3.0 or later (**AGPL-3.0-or-later**) — see [LICENSE](LICENSE).
 - **CoRE Stack secondary datasets:** **CC-BY-4.0 / CC-BY-SA-4.0** ([core-stack.org](https://core-stack.org))
 - **Community data governance:** Primary village-level community datasets remain owned and governed by respective Gram Sabhas; always respect free, prior, and informed community consent.

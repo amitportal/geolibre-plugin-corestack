@@ -3,8 +3,8 @@
   "version": "0.5.0",
   "description": "CoRE Stack Explorer for GeoLibre — 100% STAC-direct socio-ecological watershed explorer, live click-to-inspect meaning engine, 60 FPS animated water flow & D8 raindrop tracer, 3D terrain & extruded choropleths, swipe comparisons, and NRM DPR analytics across 643+ Indian blocks",
   "type": "module",
-  "license": "MIT",
-  "author": "Amit Kumar",
+  "license": "AGPL-3.0-or-later",
+  "author": "Amit Kumar <k.a.m.i.t@protonmail.com>",
   "homepage": "https://github.com/amitportal/geolibre-plugin-corestack",
   "repository": {
     "type": "git",

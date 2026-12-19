@@ -16,6 +16,7 @@ const outputPath = join(bundleDir, `${manifest.id}-${manifest.version}.zip`);
 const entries = [
   ["plugin.json", manifestPath],
   [manifest.entry, join(bundleDir, manifest.entry)],
+  ["LICENSE", join(rootDir, "LICENSE")],
 ];
 
 if (manifest.style) {

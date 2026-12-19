@@ -218,6 +218,6 @@ When GeoLibre's GeoAgent AI assistant is active, it automatically gains 8 CoRE S
 
 ## 8. Attribution & Community Governance
 
-- **Plugin Software:** Open Source (Author: **Amit Kumar**) — [`geolibre-plugin-corestack`](https://github.com/amitportal/geolibre-plugin-corestack).
+- **Plugin Software:** GNU Affero General Public License v3.0 or later (**AGPL-3.0-or-later**) — Author: **Amit Kumar** (`k.a.m.i.t@protonmail.com`) — [`geolibre-plugin-corestack`](https://github.com/amitportal/geolibre-plugin-corestack) ([LICENSE](../../LICENSE)).
 - **CoRE Stack Open Data:** Secondary datasets are licensed under **CC-BY-4.0 / CC-BY-SA-4.0** via [core-stack.org](https://core-stack.org/).
 - **Primary Community Data:** Primary village-level datasets remain owned and governed by respective Gram Sabhas; always uphold free, prior, and informed community consent.
