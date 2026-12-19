@@ -186,7 +186,7 @@ function restoreUrlDecodedPlusCode(raw: string): string {
 export const plugin: GeoLibrePlugin = {
   id: PLUGIN_ID,
   name: "CoRE Stack Watersheds & Gazetteer",
-  version: "0.1.0",
+  version: "0.1.1",
   engines: ["maplibre", "mapbox", "cesium", "arcgis"],
   urlParameterNames: ["cs_code", "cs_query"],
 

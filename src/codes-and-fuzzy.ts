@@ -643,29 +643,33 @@ export function resolveLocationCode(
     }
   }
 
-  // 3. India Post DIGIPIN (strict unprefixed guard prevents false matches on `KL`, `110001`, `120 045`)
+  // 3. Coordinate pair (DD / DMS) before unprefixed DIGIPIN so space-separated
+  //    numeric pairs like `28 77` or `28.6239 77.23` are never misread as DIGIPINs.
+  const hasExplicitDigipinPrefix = /^digipin\s*:/i.test(trimmed);
+  if (!hasExplicitDigipinPrefix) {
+    const coord = parseCoordinate(trimmed);
+    if (coord) {
+      const codes = buildCoreStackHandle("PT", coord.lat, coord.lon);
+      return {
+        kind: "coords",
+        code: `${coord.lat.toFixed(6)}, ${coord.lon.toFixed(6)}`,
+        label: `${coord.lat.toFixed(5)}°, ${coord.lon.toFixed(5)}°`,
+        lat: coord.lat,
+        lon: coord.lon,
+        bbox: [coord.lon, coord.lat, coord.lon, coord.lat],
+        geometry: { type: "Point", coordinates: [coord.lon, coord.lat] },
+        olc: codes.olc,
+        digipin: codes.digipin,
+        csHandle: codes.csHandle,
+        ...(coord.alternateIndiaSwap ? { alternateIndiaSwap: coord.alternateIndiaSwap } : {}),
+      };
+    }
+  }
+
+  // 4. India Post DIGIPIN (strict unprefixed guard prevents false matches on `KL`, `110001`, `120 045`)
   const digiCompact = normalizeDigipin(trimmed);
   if (digiCompact && shouldAcceptUnprefixedDigipin(trimmed, digiCompact)) {
     return digipinToResolved(decodeDigipin(digiCompact));
-  }
-
-  // 4. Coordinate pair (DD / DMS)
-  const coord = parseCoordinate(trimmed);
-  if (coord) {
-    const codes = buildCoreStackHandle("PT", coord.lat, coord.lon);
-    return {
-      kind: "coords",
-      code: `${coord.lat.toFixed(6)}, ${coord.lon.toFixed(6)}`,
-      label: `${coord.lat.toFixed(5)}°, ${coord.lon.toFixed(5)}°`,
-      lat: coord.lat,
-      lon: coord.lon,
-      bbox: [coord.lon, coord.lat, coord.lon, coord.lat],
-      geometry: { type: "Point", coordinates: [coord.lon, coord.lat] },
-      olc: codes.olc,
-      digipin: codes.digipin,
-      csHandle: codes.csHandle,
-      ...(coord.alternateIndiaSwap ? { alternateIndiaSwap: coord.alternateIndiaSwap } : {}),
-    };
   }
 
   return null;

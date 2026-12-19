@@ -1,6 +1,6 @@
 {
   "name": "geolibre-plugin-corestack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CoRE Stack India watersheds, socio-ecological layers, CS-* location handles, OLC/DIGIPIN enrichment, and pan-India fuzzy gazetteer plugin for GeoLibre",
   "type": "module",
   "license": "MIT",

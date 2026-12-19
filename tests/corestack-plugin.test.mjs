@@ -164,6 +164,22 @@ describe("CS-* handles, OLC/DIGIPIN resolution, layer enrichment & plugin lifecy
     const shortOlc = resolveLocationCode("439J+26", [77.21, 28.62]);
     assert.ok(shortOlc);
     assert.equal(shortOlc.kind, "olc-short");
+
+    // Space-separated decimal/integer coordinates resolve as coordinates, never unprefixed numeric DIGIPINs.
+    const decSpace = resolveLocationCode("28.6239 77.23");
+    assert.equal(decSpace?.kind, "coords");
+    assert.equal(decSpace?.lat, 28.6239);
+    assert.equal(decSpace?.lon, 77.23);
+
+    const intSpace = resolveLocationCode("28 77");
+    assert.equal(intSpace?.kind, "coords");
+    assert.equal(intSpace?.lat, 28);
+    assert.equal(intSpace?.lon, 77);
+
+    // Explicit DIGIPIN: prefix still resolves numeric DIGIPINs.
+    const explicitDigi = resolveLocationCode("DIGIPIN: 28 77");
+    assert.equal(explicitDigi?.kind, "digipin");
+    assert.equal(explicitDigi?.code, "287-7");
   });
 
   it("enriches GeoJSON features with olc, digipin, and cs_handle columns", () => {

@@ -338,7 +338,7 @@ export function renderCoreStackPanel(
   }
 
   function refreshLayerDropdown(): void {
-    layerSelect.innerHTML = "";
+    layerSelect.replaceChildren();
     const layers = app.listLayers?.() ?? [];
     if (layers.length === 0) {
       const opt = document.createElement("option");
@@ -392,7 +392,7 @@ export function renderCoreStackPanel(
 
   function renderInspected(): void {
     const pt = overlay.getInspectedPoint();
-    inspectedBox.innerHTML = "";
+    inspectedBox.replaceChildren();
     if (!pt) {
       inspectedBox.textContent = "Enable click inspector above and click anywhere on the map.";
       return;
@@ -454,7 +454,7 @@ export function renderCoreStackPanel(
   }
 
   function renderResults(): void {
-    resultsEl.innerHTML = "";
+    resultsEl.replaceChildren();
     if (codeMatch) {
       const m = codeMatch;
       const card = document.createElement("div");

@@ -1,7 +1,7 @@
 {
   "id": "geolibre-corestack",
   "name": "CoRE Stack Watersheds & Gazetteer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "dist/index.js",
   "style": "dist/style.css",
   "description": "CoRE Stack socio-ecological watershed explorer & pan-India 9-script fuzzy gazetteer: search villages, watersheds (MWS), tehsils, PINs, Plus Codes, DIGIPINs, and CS-* handles; load micro-watershed & WMS layers; enrich vector layers with location codes; and share deep links.",
