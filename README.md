@@ -1,28 +1,48 @@
-# CoRE Stack Watersheds & Gazetteer Plugin for GeoLibre (`geolibre-corestack`)
+# CoRE Stack Explorer for GeoLibre (`v0.5.0`)
 
-Official third-party [GeoLibre](https://github.com/opengeos/GeoLibre) plugin bringing **CoRE Stack** socio-ecological watershed layers, universal **OLC + DIGIPIN + `CS-*`** spatial indexing, and the pan-India 9-script map-view fuzzy gazetteer into any GeoLibre Web or Desktop workspace.
+<p align="center">
+  <img src="assets/brand/corestack_logo_badge.svg" alt="CoRE Stack Logo" width="84" />
+</p>
 
-## Features
+A cloud-native, zero-API-key **socio-ecological watershed explorer, hydrological simulator, and pan-India NRM planning workbench** for [GeoLibre](https://geolibre.app), connecting directly to [CoRE Stack](https://core-stack.org) open STAC catalogs (`catalog.stac.core-stack.org`, S3 mirror, and `api.stac.core-stack.org`).
 
-- **Offline Spatial Codes & `CS-*` Entity Handles:** Resolves CoRE Stack handles (`CS-MWS:<uid>@<OLC>`, `CS-VIL@...`, `CS-TEH@...`, `CS-WB@...`), Open Location Codes (Plus Codes, full & viewport-recovered short), India Post DIGIPIN (`L1`–`L10`), and DD/DMS coordinates completely offline.
-- **Pan-India Map-View Gazetteer (`/api/v2/search/`):** Supports `Smart | In View | Nearby | All India` viewport-aware search across villages, micro-watersheds (MWS), tehsils, districts, waterbodies, and 6-digit Indian PIN codes — plus Unicode-safe fuzzy search across loaded GeoLibre vector layers.
-- **CoRE Stack Watershed & Socio-Ecological Layers:** 1-click WMS layer loader (`Micro-Watershed Boundaries`, `Surface Waterbodies`, `LULC`, `Drainage Network`, `Terrain & Slope`, `Administrative Boundaries`) organized in a `"CoRE Stack"` layer group, plus a **1-click Vector Layer Location Code Enricher** adding `olc`, `digipin`, and `cs_handle` columns to any loaded vector layer.
-- **Strict Credential Origin Isolation:** Optional API keys are saved via GeoLibre's `app.credentials` store (OS keychain on Desktop, scoped browser storage on Web — never in project files) and are **never** attached to untrusted custom hosts loaded from a project file without explicit user approval.
-- **Deep Links & AI Assistant Tools:** Supports `?cs_code=` and `?cs_query=` URL parameters and exposes `corestack_resolve_location_code`, `corestack_search_india`, and `corestack_enrich_layer_codes` to GeoLibre's AI Assistant.
+![3D Extruded Watershed Indicator Choropleth Orbital Showcase](docs/tutorial/media/anim_08_3d_choropleth_orbit.gif)
 
-## Installation
+## Key Capabilities
 
-1. **GeoLibre Marketplace:** Open **Settings → Manage Plugins** and install **CoRE Stack Watersheds & Gazetteer**.
-2. **Direct Zip Install:** Download `geolibre-corestack-0.1.0.zip` from [Releases](https://github.com/amitportal/geolibre-plugin-corestack/releases) and load it via **Manage Plugins → Settings → Install from file**.
+- **Instant Offline Index of 643 Published Indian Blocks (25 States) + 23 Pan-India STAC Collections** — browse by State → District → Block, auto-sync to your map viewport, or search with **9-script Indic-phonetic fuzzy matching** (Devanagari, Bengali, Gurmukhi, Gujarati, Odia, Tamil, Telugu, Kannada, Malayalam + English) alongside Plus Codes (`OLC`), India Post `DIGIPIN`, and `CS-*` handles.
+- **6 Guided NRM Methodology Bundles + STACD Pipeline Lineage DAG** — 1-click cartographically z-ordered loading (rasters strictly beneath vectors, official CoRE Stack QGIS `.qml` auto-applied via `app.importLayerStyle`) for:
+  1. *Know Your Landscape (KYL) Watershed Diagnostic*
+  2. *Water Structure & Recharge Planning (CLART)*
+  3. *Agricultural Drought & Cropping Vulnerability*
+  4. *Tree Health, Forest Fringe & Restoration*
+  5. *Soil Health & Agro-Ecology Assessment*
+  6. *Socio-Environmental & SHRUG v2.2 Overlay*
+- **Click-to-Inspect Socio-Ecological Meaning & 2017–2024 LULC Trajectories** — decodes every CoRE Stack raster class (LULC, CLART, Terrain, Slope, Soil OC/N/P/K, Restoration, plus dynamic STAC `classification:classes`), multi-year vector time series (JSON fortnightly water balance, drought frequency/causality, cropping intensity, surface waterbodies, aquifers/SOGE, Mission Antyodaya, NREGA), and parallel WMS `GetFeatureInfo` multi-year LULC trajectories.
+- **60 FPS GPU Water-Flow & Hydrological Time-Series Studio** — real-time flowing water particles across DEM-oriented streams, rivers, and canals; **DEM D8 Raindrop Flow Tracer** with an interactive **hover-synced Elevation Profile** gliding a live marker along the map; **Micro-Watershed Inflow/Outflow Cascade** (entry gates, pour points, headwater detection); **Regional DEM Runoff & Ponding Sinks**; **14-Day Fortnightly Water Balance** (2D & 3D extruded) and **Seasonal Waterbodies (Kharif → Rabi → Zaid)** animations bound to GeoLibre's native Time Slider; plus **1-click Multi-Year Swipe Comparison** and **3D Ridge-to-Valley Terrain Perspective**.
+- **Watershed Analytics, Suitability, Overture Context & Gram Sabha DPR Export** — multi-layer Stress & Opportunity Diagnostic (`Critical / High / Moderate / Stable`), Interactive Vector Indicator Explorer with 12-bin histograms and 2D/3D quantile choropleths, AOI/GeoEditor-sketch CLART & LULC hectare breakdowns, 4 built-in + custom 2-raster NRM Site Suitability Mapper, GeoLibre-native **Overture Maps rural buildings & roads overlay**, batch `OLC + DIGIPIN + CS-*` vector enricher, and standalone printable **A4 HTML / CSV Watershed DPR reports**.
+- **8 GeoLibre AI Assistant Tools & Shareable Deep Links** — full conversational integration via `?plugin=geolibre-corestack&cs_block=...&cs_bundle=...&cs_code=...&cs_query=...`.
 
-## Development
+## Quick Install (Use Immediately — No Registry Wait Required!)
+
+1. Download [`geolibre-corestack-0.5.0.zip`](https://github.com/amitportal/geolibre-plugin-corestack/releases/download/v0.5.0/geolibre-corestack-0.5.0.zip) (~432 KB, including 4 catalog screenshots) from the `v0.5.0` GitHub Release (or build locally via `npm run package:geolibre`).
+2. Open **[web.geolibre.app](https://web.geolibre.app)** (or **GeoLibre Desktop**).
+3. Go to **Settings → Manage Plugins → Settings → Install from file → Choose .zip…** and select `geolibre-corestack-0.5.0.zip` (persisted in IndexedDB on Web, or app-data plugins on Desktop).
+4. Close Manage Plugins and click **Plugins → CoRE Stack Explorer** (1 click!).
+
+> **Complete Practitioner Tutorial & Live 3D Showcase:** See [`docs/tutorial/TUTORIAL.md`](docs/tutorial/TUTORIAL.md), [`docs/tutorial/TUTORIAL.html`](docs/tutorial/TUTORIAL.html) (with **15 live HD screenshots & 8 embedded MP4/GIF animations** — including 3D Fortnightly Runoff, 3D Groundwater `DeltaG` Recharge vs Overdraft, and a 3D Indicator Choropleth Orbital Flyaround on Masalia Block, Dumka, Jharkhand), [`docs/tutorial/YOUTUBE_SCRIPT_AND_STORYBOARD.md`](docs/tutorial/YOUTUBE_SCRIPT_AND_STORYBOARD.md), and real exported Masalia planning deliverables in [`docs/samples/`](docs/samples/).
+
+## Development & Packaging
 
 ```bash
 npm install
-npm run package:geolibre   # builds geolibre-plugin/dist/* and geolibre-plugin/geolibre-corestack-0.1.0.zip
-npm test                   # verifies codes, security, regression vectors, and Node ESM import
+npm run codegen:brand      # Regenerate src/brand.ts from assets/brand/corestack_logo_badge.svg
+npm run codegen:stac       # Regenerate compact offline STAC index
+npm run typecheck          # Strict TypeScript check
+npm run package:geolibre   # Build dist/index.js, dist/style.css, and geolibre-plugin/geolibre-corestack-0.5.0.zip
+npm test                   # Run unit, hydrology, analytics, and marketplace security-audit suites
 ```
 
-## License
+## Attribution & Governance
 
-MIT
+CoRE Stack open secondary datasets are licensed under **CC-BY-4.0 / CC-BY-SA-4.0** ([core-stack.org](https://core-stack.org)). Primary community data remain owned and governed by respective Gram Sabhas.

@@ -1,0 +1,6 @@
+model_id,intervention_model,suitable_ha,evaluated_ha,suitable_pct,candidate_zone_strips
+check_dams,"Check Dams / Nala Bunds",31921.4,65817.6,48.5,457
+percolation_tanks,"Percolation Tanks & Recharge Shafts",12227.5,65817.6,18.6,209
+farm_ponds,"Farm Ponds (Protective Rabi Irrigation)",2407.6,65817.6,3.7,83
+contour_trenches,"Staggered Contour Trenches & ANR",5708,65817.6,8.7,120
+custom_clart12_slope04,"Custom Rule: CLART Recharge (1,2) AND Gentle Slope (0–4%)",31218,65817.6,47.4,449

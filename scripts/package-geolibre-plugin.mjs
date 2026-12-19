@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { deflateRawSync } from "node:zlib";
 
 const rootDir = dirname(dirname(fileURLToPath(import.meta.url)));
 const bundleDir = join(rootDir, "geolibre-plugin");
@@ -21,6 +22,18 @@ if (manifest.style) {
   entries.push([manifest.style, join(bundleDir, manifest.style)]);
 }
 
+try {
+  const shotsDir = join(bundleDir, "screenshots");
+  const shotFiles = (await readdir(shotsDir))
+    .filter((f) => /\.(?:png|jpe?g|webp)$/i.test(f))
+    .sort();
+  for (const f of shotFiles) {
+    entries.push([`screenshots/${f}`, join(shotsDir, f)]);
+  }
+} catch {
+  // Optional marketplace catalog screenshots directory
+}
+
 await mkdir(bundleDir, { recursive: true });
 const zip = await createZip(entries);
 await writeFile(outputPath, zip);
@@ -34,37 +47,41 @@ async function createZip(items) {
   let offset = 0;
 
   for (const [name, filePath] of items) {
-    const data = await readFile(filePath);
+    const rawData = await readFile(filePath);
+    const deflated = deflateRawSync(rawData, { level: 9 });
+    const useDeflate = deflated.length < rawData.length;
+    const payload = useDeflate ? deflated : rawData;
+    const method = useDeflate ? 8 : 0;
     const encodedName = Buffer.from(name, "utf8");
-    const crc = crc32(data);
+    const crc = crc32(rawData);
     const { date, time } = FIXED_DOS_DATE_TIME;
 
     const localHeader = Buffer.alloc(30);
     localHeader.writeUInt32LE(0x04034b50, 0);
     localHeader.writeUInt16LE(20, 4);
     localHeader.writeUInt16LE(0x0800, 6);
-    localHeader.writeUInt16LE(0, 8);
+    localHeader.writeUInt16LE(method, 8);
     localHeader.writeUInt16LE(time, 10);
     localHeader.writeUInt16LE(date, 12);
     localHeader.writeUInt32LE(crc, 14);
-    localHeader.writeUInt32LE(data.length, 18);
-    localHeader.writeUInt32LE(data.length, 22);
+    localHeader.writeUInt32LE(payload.length, 18);
+    localHeader.writeUInt32LE(rawData.length, 22);
     localHeader.writeUInt16LE(encodedName.length, 26);
     localHeader.writeUInt16LE(0, 28);
 
-    localParts.push(localHeader, encodedName, data);
+    localParts.push(localHeader, encodedName, payload);
 
     const centralHeader = Buffer.alloc(46);
     centralHeader.writeUInt32LE(0x02014b50, 0);
     centralHeader.writeUInt16LE(20, 4);
     centralHeader.writeUInt16LE(20, 6);
     centralHeader.writeUInt16LE(0x0800, 8);
-    centralHeader.writeUInt16LE(0, 10);
+    centralHeader.writeUInt16LE(method, 10);
     centralHeader.writeUInt16LE(time, 12);
     centralHeader.writeUInt16LE(date, 14);
     centralHeader.writeUInt32LE(crc, 16);
-    centralHeader.writeUInt32LE(data.length, 20);
-    centralHeader.writeUInt32LE(data.length, 24);
+    centralHeader.writeUInt32LE(payload.length, 20);
+    centralHeader.writeUInt32LE(rawData.length, 24);
     centralHeader.writeUInt16LE(encodedName.length, 28);
     centralHeader.writeUInt16LE(0, 30);
     centralHeader.writeUInt16LE(0, 32);
@@ -74,7 +91,7 @@ async function createZip(items) {
     centralHeader.writeUInt32LE(offset, 42);
 
     centralParts.push(centralHeader, encodedName);
-    offset += localHeader.length + encodedName.length + data.length;
+    offset += localHeader.length + encodedName.length + payload.length;
   }
 
   const centralDirectory = Buffer.concat(centralParts);

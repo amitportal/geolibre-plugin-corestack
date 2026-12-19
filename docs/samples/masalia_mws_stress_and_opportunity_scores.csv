@@ -1,0 +1,68 @@
+uid,priority_tier,area_in_ha,stress_count,gw_stress,drought_stress,irrigation_risk,wb_rejuv_candidates,net_well_depth_m,drought_mod_sev_yrs,cropping_intensity,single_kharif_pct,soge_class,active_stresses,primary_nrm_focus
+12_305795,Moderate,641.21,1,0,1,0,0,25.928323865102385,0,1.52,14.6,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_307609,Moderate,1317.75,1,0,1,0,0,15.347620180983535,0,1.37,12.3,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_308492,High,1171.58,2,0,1,0,1,31.570936990004896,0,1.4,6.5,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_308948,High,891.52,2,1,1,0,0,-64.92381194639783,0,1.17,10.6,Safe,Groundwater Stress; High Drought Incidence,Recharge structures (percolation tanks/check dams) & demand governance
+12_309695,High,1442.7,2,1,1,0,0,-156.07460920838744,0,0.5,16,Safe,Groundwater Stress; High Drought Incidence,Recharge structures (percolation tanks/check dams) & demand governance
+12_310220,Moderate,2137.9,1,0,0,0,3,33.618223863713624,,1.48,18.1,Safe,Waterbody Rejuvenation (3),Desilt & strengthen seasonal ponds to extend Rabi retention
+12_312558,Moderate,1080.3,1,0,1,0,0,46.28148523805269,0,1.64,4.8,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_313014,High,1637.46,2,0,1,0,2,47.494702529950786,0,1.63,4,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_313277,High,635.6,2,0,1,0,1,50.112116505150354,0,1.55,8.9,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_314843,Moderate,1076.49,1,0,1,0,0,46.46969514292799,0,1.67,8.7,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_315140,Moderate,2034.89,1,0,1,0,0,38.609924375960716,0,1.59,6.1,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_317063,High,1480.78,2,0,1,0,2,56.443673268236196,0,1.59,21.5,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_318533,High,1946.15,2,0,1,0,2,53.38485259078835,0,1.61,17,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_318789,Moderate,864.64,1,0,1,0,0,42.85697657909442,0,1.63,5.8,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_319549,High,1606.86,2,0,1,0,2,47.40668049073993,0,1.66,15.5,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_319785,Moderate,521.1,1,0,1,0,0,38.38904688186073,0,1.65,2.1,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_320259,Moderate,539.37,1,0,1,0,0,47.90040044802128,0,1.65,10.3,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_320690,High,800.94,2,0,1,0,2,51.81414518354322,0,1.6,17.1,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_320895,High,1703.69,2,0,1,0,1,50.727469867836604,0,1.66,15.8,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_321768,Moderate,788.16,1,0,1,0,0,,0,,,,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_322030,High,1357.87,2,0,1,0,2,49.191530665333595,0,1.63,17.1,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_322313,High,946.79,2,0,1,0,1,57.67122352086726,0,1.5,8.7,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_322520,Moderate,807.82,1,0,1,0,0,53.532184034592206,0,1.61,10.5,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_322937,High,1106.92,2,0,1,0,3,49.37934624679049,0,1.65,10.4,Safe,High Drought Incidence; Waterbody Rejuvenation (3),In-situ soil moisture conservation & protective irrigation
+12_332579,High,939.76,2,0,1,0,1,52.08646920317349,0,1.56,18.6,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_332770,High,1330.78,2,0,1,0,5,38.640682928383654,0,1.69,9.7,Safe,High Drought Incidence; Waterbody Rejuvenation (5),In-situ soil moisture conservation & protective irrigation
+12_332771,High,1766.69,2,0,1,0,4,39.17067526560463,0,1.57,19.9,Safe,High Drought Incidence; Waterbody Rejuvenation (4),In-situ soil moisture conservation & protective irrigation
+12_332915,Moderate,616.73,1,0,1,0,0,,0,,,,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_333288,High,1260.97,2,0,1,0,2,54.401975367426516,0,1.6,11.2,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_333447,High,714.75,2,0,1,0,2,36.0933606338256,0,1.62,17.5,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_333663,Moderate,946.56,1,0,1,0,0,38.02809743920423,0,1.69,12.7,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_339510,High,1260.05,2,0,1,0,2,45.31917031137911,0,1.82,6.4,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_342256,Moderate,2482.88,1,0,1,0,0,,0,1,10.6,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_344879,Moderate,704.65,1,0,1,0,0,,0,0.97,15,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_346952,High,1173.03,2,1,1,0,0,-72.81009845310344,0,1.02,15.9,Safe,Groundwater Stress; High Drought Incidence,Recharge structures (percolation tanks/check dams) & demand governance
+12_347489,Moderate,2157.09,1,0,1,0,0,,0,1.57,14.2,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_349095,High,1268.18,2,0,1,0,3,50.380890574960404,0,1.47,31.5,Safe,High Drought Incidence; Waterbody Rejuvenation (3),In-situ soil moisture conservation & protective irrigation
+12_349531,High,1271,2,0,1,0,1,58.19087602165265,0,1.48,27.5,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_351003,High,2331.12,2,0,1,0,1,50.40413432010648,0,1.52,20.8,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_352646,High,878.01,2,0,1,0,2,51.17598762111213,0,1.6,23.9,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_353231,High,2109.8,2,0,1,0,3,59.245748040990804,0,1.48,28.2,Safe,High Drought Incidence; Waterbody Rejuvenation (3),In-situ soil moisture conservation & protective irrigation
+12_354480,High,711.58,2,0,1,0,23,55.08300418070131,0,1.52,22.3,Safe,High Drought Incidence; Waterbody Rejuvenation (23),In-situ soil moisture conservation & protective irrigation
+12_354931,High,1195.06,2,0,1,0,10,55.41537958078797,0,1.38,27.3,Safe,High Drought Incidence; Waterbody Rejuvenation (10),In-situ soil moisture conservation & protective irrigation
+12_355341,High,853.58,2,0,1,0,12,54.062302866115076,0,1.26,30.4,Safe,High Drought Incidence; Waterbody Rejuvenation (12),In-situ soil moisture conservation & protective irrigation
+12_355643,High,1273.87,2,0,1,0,1,57.03726161371773,0,1.41,14.7,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_356033,High,1271.46,2,0,1,0,5,54.20549061722482,0,1.56,15.5,Safe,High Drought Incidence; Waterbody Rejuvenation (5),In-situ soil moisture conservation & protective irrigation
+12_357203,High,714.21,2,0,1,0,2,53.99746560843674,0,1.36,7.1,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_358090,High,1669.49,2,0,1,0,4,54.89753881158082,0,1.63,8.8,Safe,High Drought Incidence; Waterbody Rejuvenation (4),In-situ soil moisture conservation & protective irrigation
+12_358494,Moderate,642.85,1,0,1,0,0,56.03365424967601,0,1.47,4.4,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_359307,High,1972.96,2,0,1,0,5,55.70558532053048,0,1.52,17.9,Safe,High Drought Incidence; Waterbody Rejuvenation (5),In-situ soil moisture conservation & protective irrigation
+12_364736,High,954.19,2,0,1,0,2,42.02085826500418,0,1.25,14.1,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_365066,High,1861.18,2,0,1,0,1,43.99496772446781,0,1.22,23.2,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_365251,High,1168.55,2,0,1,0,1,39.75547950565125,0,1.55,21.7,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_365593,Moderate,507.46,1,0,1,0,0,47.58295126569748,0,1.63,19.3,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_365856,High,4474.88,2,0,1,0,5,64.9655014986043,0,1.45,14.1,Safe,High Drought Incidence; Waterbody Rejuvenation (5),In-situ soil moisture conservation & protective irrigation
+12_366744,High,1499.65,2,0,1,0,1,45.20885352423347,0,1.49,19,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_367323,High,1017.14,2,0,1,0,6,63.39989201610142,0,1.59,13.4,Safe,High Drought Incidence; Waterbody Rejuvenation (6),In-situ soil moisture conservation & protective irrigation
+12_368442,High,511.99,2,0,1,0,6,64.9080848974044,0,1.46,10,Safe,High Drought Incidence; Waterbody Rejuvenation (6),In-situ soil moisture conservation & protective irrigation
+12_369944,High,1489.22,2,0,1,0,2,67.67486395731044,0,1.54,9.7,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_372241,High,1540.14,2,0,1,0,2,27.21098247131264,0,1.7,5.7,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_372531,Moderate,693.24,1,0,1,0,0,55.10836484693449,0,1.74,4.3,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_372747,High,642.67,2,0,1,0,2,54.14447996136737,0,1.73,6.1,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_372900,High,707.57,2,0,1,0,2,56.98956774110702,0,1.65,11,Safe,High Drought Incidence; Waterbody Rejuvenation (2),In-situ soil moisture conservation & protective irrigation
+12_373087,High,635.92,2,0,1,0,1,52.52659916707637,0,1.68,15.8,Safe,High Drought Incidence; Waterbody Rejuvenation (1),In-situ soil moisture conservation & protective irrigation
+12_376083,Moderate,695.59,1,0,1,0,0,71.12892068942003,0,1.63,7.8,Safe,High Drought Incidence,In-situ soil moisture conservation & protective irrigation
+12_376266,Stable,1117.3,0,0,0,0,0,67.26584445349486,,1.52,6.4,Safe,None detected,Maintain watershed health & monitor seasonal balance
+12_379055,Stable,949.51,0,0,0,0,0,,,0.72,3.4,Safe,None detected,Maintain watershed health & monitor seasonal balance

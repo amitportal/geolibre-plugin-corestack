@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoRE Stack Explorer for GeoLibre (v0.5.0) — Complete Practitioner Tutorial &amp; WebGL/3D Showcase</title>
+  <style>
+    :root {
+      --teal: #0f4c5c;
+      --teal-mid: #0f766e;
+      --cream: #fcf5ea;
+      --slate: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      color: var(--slate);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f4c5c 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 40px 24px 36px;
+      border-bottom: 4px solid #f59e0b;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .hero img {
+      width: 92px;
+      height: 92px;
+      background: var(--cream);
+      border-radius: 18px;
+      padding: 8px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 2rem; line-height: 1.2; }
+    .hero p { margin: 0 0 14px; color: #e2e8f0; max-width: 780px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .btn-primary { background: #ffffff; color: var(--teal); }
+    .btn-secondary { background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.35); }
+    main {
+      max-width: 1100px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+    section {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--teal);
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+      font-size: 1.4rem;
+    }
+    h3 { color: var(--teal-mid); margin-top: 24px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      color: #0f172a;
+    }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 12px 14px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.86rem;
+    }
+    .callout {
+      background: #f0fdfa;
+      border-left: 4px solid var(--teal-mid);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+    }
+    figure {
+      margin: 18px 0;
+      text-align: center;
+    }
+    figure img, figure video {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.09);
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      text-align: center;
+    }
+    .kpi strong { display: block; font-size: 1.35rem; color: var(--teal); }
+    .kpi span { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <img src="../../assets/brand/corestack_logo_badge.svg" alt="CoRE Stack Logo" />
+      <div>
+        <h1>CoRE Stack Explorer for GeoLibre (v0.5.0)</h1>
+        <p>
+          Complete Practitioner Tutorial &amp; Live WebGL/3D Showcase — Explore 643 Indian blocks directly from
+          CoRE Stack STAC in your browser with zero API keys: 6 Guided NRM Bundles, 9-script Indic search,
+          2017–2024 LULC trajectories, 60 FPS GPU water currents, hover-synced DEM raindrop profiles,
+          3D-extruded Fortnightly Water Balance, 1,311 Seasonal Ponds, 1-click LULC Split-Swipe,
+          5-Model NRM Suitability, 8 AI Assistant tools &amp; Gram Sabha A4 DPR reports
+          (captured live in GeoLibre Web on Masalia Block, Dumka, Jharkhand).
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://github.com/amitportal/geolibre-plugin-corestack/releases/download/v0.5.0/geolibre-corestack-0.5.0.zip">Download Plugin ZIP (v0.5.0 · 432 KB)</a>
+          <a class="btn btn-secondary" href="https://web.geolibre.app" target="_blank" rel="noreferrer">Open GeoLibre Web</a>
+          <a class="btn btn-secondary" href="../samples/masalia_watershed_dpr_report.html">View Live Masalia A4 DPR</a>
+          <a class="btn btn-secondary" href="YOUTUBE_SCRIPT_AND_STORYBOARD.md">YouTube Script &amp; Storyboard</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Use It Today — Zero Wait for the GeoLibre Plugins Registry!</h2>
+      <div class="callout">
+        <strong>Instant Local &amp; Web Install:</strong> You do <em>not</em> need to wait for the official GeoLibre Plugins Registry PR to start using <strong>CoRE Stack Explorer v0.5.0</strong>. GeoLibre Web (<code>https://web.geolibre.app</code>) and GeoLibre Desktop both support direct 1-click <code>.zip</code> installation, live Manifest URLs, and Desktop local directory loading.
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Option A — 1-Click ZIP Upload (Web &amp; Desktop)</h3>
+          <ol>
+            <li>Open <strong>web.geolibre.app</strong> or <strong>GeoLibre Desktop</strong>.</li>
+            <li>Go to <strong>Settings → Manage Plugins → Settings</strong>.</li>
+            <li>Under <strong>Install from file</strong>, click <strong>Choose .zip…</strong> and pick <code>geolibre-corestack-0.5.0.zip</code>.</li>
+            <li>On Web, GeoLibre persists it in IndexedDB across visits; on Desktop, it copies it into app-data plugins.</li>
+            <li>Close Manage Plugins and click <strong>Plugins → CoRE Stack Explorer</strong> (1 click!).</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Option B &amp; C — Manifest URL or Local Directory</h3>
+          <ul>
+            <li><strong>Manifest URL (Web &amp; Desktop):</strong> Serve <code>geolibre-plugin/</code> over HTTPS or <code>http://localhost:8787</code> (CORS enabled) and add <code>.../plugin.json</code> under <strong>Manifest URLs</strong>.</li>
+            <li><strong>Local Directory (Desktop):</strong> Add <code>/path/to/geolibre-plugin-corestack/geolibre-plugin</code> under <strong>Local directories</strong> for zero-rezip live development.</li>
+            <li><strong>Registry (After Release):</strong> 1-click <strong>Install / Update</strong> directly from <strong>Manage Plugins</strong> once published to <code>opengeos/geolibre-plugins</code>.</li>
+          </ul>
+        </div>
+      </div>
+      <figure>
+        <img src="media/01_install_from_zip_dialog.png" alt="Installing geolibre-corestack-0.5.0.zip inside GeoLibre Manage Plugins" />
+        <figcaption>Figure 1 — Uploading <code>geolibre-corestack-0.5.0.zip</code> directly in GeoLibre's Manage Plugins → Settings tab (zero registry wait).</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>2. 643 Indian Blocks, 6 Guided NRM Bundles &amp; Direct-CORS Auto-Styled Layers</h2>
+      <p>
+        Browse all <strong>643 published CoRE Stack blocks (25 states)</strong> and <strong>23 Pan-India collections</strong> offline using 9-script Indic fuzzy search, State → District → Block dropdowns, or <strong>⟳ Sync View</strong>. Select any of the <strong>6 Guided Methodology Bundles</strong> to preview exact <code>✓ On Map</code> / <code>● Cached</code> / <code>↓ Fetch</code> counts and inspect the <strong>STACD Pipeline Lineage DAG</strong> before loading.
+      </p>
+      <figure>
+        <img src="media/02_explorer_overview_and_bundles.png" alt="CoRE Stack Explorer overview for Masalia Block" />
+        <figcaption>Figure 2 — Right-docked CoRE Stack Explorer showing Masalia Block (72 STAC series / 109 items), Pre-Flight Bundle Manifest, and Top Toolbar CoRE Stack menu.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/03_styled_watershed_layers.png" alt="Auto-styled 30m CLART raster beneath Masalia drainage lines and waterbodies" />
+        <figcaption>Figure 3 — Vivid 30 m CLART recharge classes stacked cleanly underneath Masalia's Strahler drainage lines and 1,311 surface waterbodies (zero proxy errors, Diagnostics: 0).</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>3. Click-to-Inspect Socio-Ecological Meaning &amp; 2017–2024 LULC Trajectory</h2>
+      <p>
+        Click anywhere on the map to reveal universal spatial codes (<strong>OLC Plus Code</strong>, <strong>India Post DIGIPIN</strong>, <strong>CS-* Handle</strong>, <strong>UTM EPSG</strong>), live parallel WMS raster pixel interpretations, an <strong>8-year 10 m IndiaSAT LULC trajectory strip (2017–2024)</strong>, and decoded JSON water-balance charts.
+      </p>
+      <figure>
+        <img src="media/04_click_inspect_meaning_and_lulc_trajectory.png" alt="Click-to-Inspect site meaning and 2017-2024 LULC trajectory" />
+        <figcaption>Figure 4 — Live Site Meaning Inspector revealing OLC <code>7MP9447R+FG</code>, DIGIPIN <code>252-KJCT-35C</code>, CLART Moderate Recharge guidance, and 2017–2024 LULC cropping shifts.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>4. 60 FPS GPU Water Flow, Hover-Synced DEM Raindrop &amp; MWS Inflow/Outflow</h2>
+      <h3>4.1 60 FPS GPU Flowing Water Currents (Streams, Rivers &amp; Mayurakshi Canal)</h3>
+      <figure>
+        <video autoplay loop muted playsinline controls poster="media/05_live_60fps_water_flow_streams_rivers_canals.png">
+          <source src="media/anim_01_live_60fps_water_flow.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Video 1 — Live 60 FPS GPU water droplets flowing downhill along Masalia's DEM-oriented streams, rivers, and violet Mayurakshi Canal.</figcaption>
+      </figure>
+
+      <h3>4.2 DEM D8 Raindrop Tracer &amp; Hover-Synced Elevation Profile (Floating Studio)</h3>
+      <figure>
+        <video autoplay loop muted playsinline controls poster="media/06_raindrop_trace_and_floating_studio_profile.png">
+          <source src="media/anim_02_raindrop_hover_profile_sync.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Video 2 — Sweeping across the Floating Studio Elevation Profile SVG glides a synchronized marker along the 33.4 km hillslope-to-stream path over 30 m CLART.</figcaption>
+      </figure>
+
+      <h3>4.3 Micro-Watershed Inflow / Outflow Cascade (MWS <code>12_309695</code>)</h3>
+      <figure>
+        <img src="media/07_mws_inflow_outflow_cascade_gates.png" alt="MWS 12_309695 Inflow and Outflow Cascade" />
+        <figcaption>Figure 5 — MWS <code>12_309695</code> (1,442.7 ha): 6 upstream feeding MWS (8,602.6 ha), 64 cyan inflow entry gates, 61 red outflow pour points, and 5 downstream catchments.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>5. GeoLibre-Exclusive 3D Extruded Animated Maps, Seasonal Ponds &amp; Split-Swipe LULC</h2>
+      <h3>5.1 14-Day Fortnightly Surface Runoff — 2D Pulse &amp; 3D Extruded Monsoon Skyline</h3>
+      <div class="grid-2">
+        <figure>
+          <video autoplay loop muted playsinline controls>
+            <source src="media/anim_03_fortnightly_water_balance_runoff.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Video 3 — 2D Fortnightly Surface Runoff pulse across all 65 Masalia MWS with clickable hydrograph.</figcaption>
+        </figure>
+        <figure>
+          <video autoplay loop muted playsinline controls poster="media/08_fortnightly_water_balance_3d_extrusion.png">
+            <source src="media/anim_04_fortnightly_3d_extrusion_cycle.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Video 4 — 3D-extruded Fortnightly Runoff erupting into 4.8 km monsoon towers across Masalia at 58° terrain pitch.</figcaption>
+        </figure>
+      </div>
+
+      <h3>5.2 3D Groundwater <code>DeltaG</code> Overdraft vs Recharge &amp; 3D Indicator Choropleth Orbital Flyaround</h3>
+      <div class="grid-2">
+        <figure>
+          <video autoplay loop muted playsinline controls poster="media/14_3d_groundwater_deltag_recharge_vs_draft.png">
+            <source src="media/anim_07_3d_groundwater_deltag_cycle.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Video 5 — 3D Fortnightly Groundwater <code>DeltaG</code>: crimson overdraft walls (-41.59 mm) shifting through winter Rabi pumping corridors into cobalt monsoon recharge towers (+92.14 mm).</figcaption>
+        </figure>
+        <figure>
+          <video autoplay loop muted playsinline controls poster="media/15_3d_indicator_choropleth_orbit.png">
+            <source src="media/anim_08_3d_choropleth_orbit.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Video 6 — Smooth 3D orbital flyaround over Masalia's 67-MWS <code>single_kharif_pct</code> rainfed vulnerability skyline (5-class <code>ylorrd</code> extrusion).</figcaption>
+        </figure>
+      </div>
+
+      <h3>5.3 Seasonal Surface Waterbodies (1,311 Village Ponds: Kharif → Rabi → Zaid)</h3>
+      <figure>
+        <video autoplay loop muted playsinline controls poster="media/09_waterbodies_kharif_rabi_zaid_cycle.png">
+          <source src="media/anim_05_waterbodies_kharif_rabi_zaid_cycle.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Video 7 — Masalia's 1,311 village ponds &amp; Massanjor reservoir brimming deep navy in Kharif (688 brimming, 900 wet) and drying to amber beds in Zaid.</figcaption>
+      </figure>
+
+      <h3>5.4 1-Click 10 m IndiaSAT LULC Split-Swipe (2017 vs 2024)</h3>
+      <figure>
+        <video autoplay loop muted playsinline controls poster="media/10_multiyear_lulc_swipe_compare.png">
+          <source src="media/anim_06_lulc_swipe_compare.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Video 8 — GeoLibre's vertical Layer Swipe comparing 10 m IndiaSAT LULC 2017 (left) against 2024 (right) with zero configuration.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>6. Watershed Stress Diagnostic, 5-Model NRM Suitability &amp; Real Masalia Samples</h2>
+      <div class="kpi-strip">
+        <div class="kpi"><strong>67</strong><span>Masalia MWS Scored</span></div>
+        <div class="kpi"><strong>31,921 ha</strong><span>Check Dam Suitable</span></div>
+        <div class="kpi"><strong>12,228 ha</strong><span>Percolation Tanks</span></div>
+        <div class="kpi"><strong>2,408 ha</strong><span>Farm Ponds</span></div>
+        <div class="kpi"><strong>5,708 ha</strong><span>Contour Trenches</span></div>
+      </div>
+      <div class="grid-2">
+        <figure>
+          <img src="media/11_watershed_stress_diagnostic_and_indicator_explorer.png" alt="Watershed Stress Diagnostic and Indicator Explorer" />
+          <figcaption>Figure 6 — 67-MWS Stress Diagnostic (45 High · 20 Moderate · 2 Stable) + 12-bin Indicator Explorer histogram.</figcaption>
+        </figure>
+        <figure>
+          <img src="media/12_nrm_suitability_and_aoi_breakdown.png" alt="Check Dams Suitability and AOI Breakdown" />
+          <figcaption>Figure 7 — Emerald Check-Dam suitability zones overlaid with CLART &amp; LULC AOI hectare breakdown bars.</figcaption>
+        </figure>
+      </div>
+      <figure>
+        <img src="media/13_gram_sabha_dpr_html_report.png" alt="Standalone A4 Gram Sabha DPR HTML Report" />
+        <figcaption>Figure 8 — Real exported standalone printable A4 HTML Gram Sabha Watershed DPR Report for Masalia Block.</figcaption>
+      </figure>
+      <div class="btn-row">
+        <a class="btn btn-primary" style="border:1px solid #cbd5e1" href="../samples/masalia_watershed_dpr_report.html">Open Masalia A4 HTML DPR</a>
+        <a class="btn btn-primary" style="border:1px solid #cbd5e1" href="../samples/masalia_mws_stress_and_opportunity_scores.csv">Download 67-MWS Stress CSV</a>
+        <a class="btn btn-primary" style="border:1px solid #cbd5e1" href="../samples/masalia_nrm_suitability_summary.csv">Download 5-Model Suitability CSV</a>
+        <a class="btn btn-primary" style="border:1px solid #cbd5e1" href="../samples/masalia_aoi_landscape_breakdown.csv">Download AOI Breakdown CSV</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>7. Deep Links &amp; 8 Built-In GeoLibre AI Assistant Tools</h2>
+      <p>Share live watershed views directly by URL (no login or project file required):</p>
+      <pre>https://web.geolibre.app/?plugin=geolibre-corestack&amp;cs_block=jharkhand/dumka/masalia&amp;cs_bundle=clart_water_structures
+https://web.geolibre.app/?plugin=geolibre-corestack&amp;cs_code=CS-MWS:12_347489@7MP96668+22</pre>
+      <p>
+        GeoLibre's AI assistant automatically unlocks <strong>8 CoRE Stack tools</strong>:
+        <code>corestack_resolve_location_code</code>, <code>corestack_search_india</code>,
+        <code>corestack_list_block_layers</code>, <code>corestack_load_stac_layers</code>,
+        <code>corestack_inspect_point</code>, <code>corestack_trace_water_flow</code>,
+        <code>corestack_watershed_diagnostic</code>, and <code>corestack_enrich_layer_codes</code>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>CoRE Stack Explorer for GeoLibre (v0.5.0)</strong> · Author: Amit Kumar · CoRE Stack open secondary datasets licensed under CC-BY-4.0 / CC-BY-SA-4.0 (<a href="https://core-stack.org/">core-stack.org</a>). Primary village community data remain owned and governed by respective Gram Sabhas.
+  </footer>
+</body>
+</html>
