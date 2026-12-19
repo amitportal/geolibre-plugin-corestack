@@ -1,0 +1,242 @@
+.gl-corestack-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-size: 12px;
+  color: hsl(var(--foreground, 222 47% 11%));
+}
+
+.gl-corestack-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 8px 10px 6px;
+  border-bottom: 1px solid hsl(var(--border, 214 32% 91%));
+}
+
+.gl-corestack-tab {
+  padding: 5px 6px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: hsl(var(--muted-foreground, 215 16% 47%));
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gl-corestack-tab.is-active {
+  background: hsl(var(--muted, 210 40% 96%));
+  border-color: hsl(var(--border, 214 32% 85%));
+  color: hsl(var(--foreground, 222 47% 11%));
+}
+
+.gl-corestack-body {
+  padding: 10px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.gl-corestack-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gl-corestack-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid hsl(var(--border, 214 32% 91%));
+  background: hsl(var(--card, 0 0% 100%));
+}
+
+.gl-corestack-heading {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.gl-corestack-row {
+  display: flex;
+  gap: 6px;
+}
+
+.gl-corestack-input,
+.gl-corestack-select {
+  width: 100%;
+  min-width: 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid hsl(var(--border, 214 32% 85%));
+  background: hsl(var(--background, 0 0% 100%));
+  color: inherit;
+  font-size: 12px;
+}
+
+.gl-corestack-btn {
+  padding: 5px 9px;
+  border-radius: 6px;
+  border: 1px solid hsl(var(--border, 214 32% 85%));
+  background: hsl(var(--muted, 210 40% 96%));
+  color: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gl-corestack-btn-primary {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.gl-corestack-scopes,
+.gl-corestack-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.gl-corestack-pill {
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid hsl(var(--border, 214 32% 85%));
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.gl-corestack-pill.is-active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.gl-corestack-status,
+.gl-corestack-hint,
+.gl-corestack-sub {
+  margin: 0;
+  font-size: 11px;
+  color: hsl(var(--muted-foreground, 215 16% 47%));
+}
+
+.gl-corestack-results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gl-corestack-group-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: hsl(var(--muted-foreground, 215 16% 47%));
+  margin-top: 2px;
+}
+
+.gl-corestack-hit {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  border-radius: 7px;
+  border: 1px solid hsl(var(--border, 214 32% 88%));
+  background: hsl(var(--card, 0 0% 100%));
+  cursor: pointer;
+}
+
+.gl-corestack-hit:hover {
+  border-color: #2563eb;
+}
+
+.gl-corestack-hit-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.gl-corestack-badge {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.14);
+  color: #2563eb;
+}
+
+.gl-corestack-chip {
+  padding: 2px 6px;
+  border-radius: 5px;
+  border: 1px solid hsl(var(--border, 214 32% 85%));
+  background: hsl(var(--muted, 210 40% 96%));
+  color: inherit;
+  font-size: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  cursor: pointer;
+}
+
+.gl-corestack-wms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gl-corestack-wms-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid hsl(var(--border, 214 32% 90%));
+}
+
+.gl-corestack-wms-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.gl-corestack-wms-info span {
+  font-size: 10.5px;
+  color: hsl(var(--muted-foreground, 215 16% 47%));
+}
+
+.gl-corestack-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gl-corestack-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.gl-corestack-inspected {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.gl-corestack-fallback-btn {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #ffffff;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
