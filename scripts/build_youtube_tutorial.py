@@ -1591,12 +1591,18 @@ All files in this folder are evergreen and ready to upload directly to YouTube S
 
 ### Title
 ```text
-CoRE Stack Explorer for GeoLibre — 3D Water Balance, 60 FPS Flow, LULC Swipe & Browser Watershed Planning
+CoRE Stack GeoLibre Plugin — Watch Water Fill & Dry, Track Flow & Plan Watersheds in Browser
 ```
 
 ### Description
 ```text
-Explore Indian watersheds in live 3D right inside your web browser — with zero GIS installation, zero API keys, and zero coding! Watch Masalia Block (Dumka, Jharkhand) come alive in GeoLibre Web with 3D extruded fortnightly Runoff and Groundwater DeltaG skylines, 3D orbital indicator choropleths, 60 FPS GPU flowing water currents, hover-synced DEM Raindrop elevation profiles, MWS entry/exit pour gates, 1,311 seasonal village ponds, 1-click 10m IndiaSAT LULC Split-Swipe (2017 vs 2024), 5-model NRM site suitability, 8 built-in AI Assistant tools, shareable deep links, and printable A4 Gram Sabha DPR reports.
+Watch ponds, streams, and groundwater fill up and dry out across seasons, track how rain and water move downhill across a landscape, compare multi-year crop and land-use changes, and plan Indian watersheds — all in live 3D right inside your web browser with zero GIS installation, zero API keys, and zero coding!
+
+Using the free, open-source CoRE Stack Explorer plugin for GeoLibre on real CoRE Stack data for Masalia Block (Dumka, Jharkhand), this walkthrough shows how to:
+• Watch water arrive, move & change over time: 60 FPS GPU flowing streams/rivers/canals, hover-synced DEM Raindrop elevation profiles, and micro-watershed (MWS) entry/exit pour gates
+• See landscapes fill up & dry out in 3D: fortnightly 3D Runoff & Groundwater DeltaG (overdraft to monsoon recharge), 3D orbital indicator skylines, and 1,311 seasonal village ponds (Kharif, Rabi & Zaid)
+• Compare land & crop shifts: 1-click 10m IndiaSAT LULC Split-Swipe (2017 vs 2024) and click-to-inspect Plus Code / DIGIPIN socio-ecological meaning
+• Plan & share in minutes: stress diagnostics, 5-model NRM site suitability, 8 built-in AI Assistant tools, shareable browser deep links, and printable A4 Gram Sabha DPR reports
 
 Install & Links:
 • Official GeoLibre Plugins Catalog (search "CoRE Stack Explorer" in GeoLibre Manage Plugins): https://plugins.geolibre.app/catalog/geolibre-corestack/
@@ -1626,12 +1632,18 @@ GeoLibre, CoRE Stack, MapLibre, WebGL GIS, 3D Watershed, India GIS, Water Balanc
 
 ### Title
 ```text
-GeoLibre में CoRE Stack Explorer — 3D जल संतुलन, 60 FPS जल प्रवाह, LULC स्वाइप और ब्राउज़र वॉटरशेड प्लानिंग (हिंदी ट्यूटोरियल)
+CoRE Stack GeoLibre प्लगइन — पानी भरते-सूखते देखें, प्रवाह ट्रैक करें और वॉटरशेड प्लान करें
 ```
 
 ### Description
 ```text
-बिना किसी भारी GIS सॉफ्टवेयर, बिना API कुंजी और बिना कोडिंग के सीधे अपने वेब ब्राउज़र में भारत के वॉटरशेड को लाइव 3D में देखें! मासलिया ब्लॉक (दुमका, झारखंड) के वास्तविक ओपन कोर स्टैक डेटा पर देखें — 3D पाक्षिक सतही बहाव और भूजल DeltaG (दोहन से मानसूनी रिचार्ज), 3D ऑर्बिटल इंडिकेटर स्काईलाइन, 60 FPS GPU जलधाराएँ, होवर-सिंक DEM रेनड्रॉप ऊँचाई प्रोफ़ाइल, MWS प्रवेश व निकास द्वार, 1,311 गाँव के तालाब (खरीफ़-रबी-ज़ायद), 1-क्लिक 10m फसल स्प्लिट-स्वाइप (2017 बनाम 2024), 5-मॉडल एनआरएम साइट उपयुक्तता, 8 AI असिस्टेंट टूल, शेयर करने योग्य डीप लिंक और प्रिंटेबल A4 ग्राम सभा DPR रिपोर्ट।
+सीधे अपने वेब ब्राउज़र में — बिना किसी भारी GIS सॉफ्टवेयर, बिना API कुंजी और बिना कोडिंग के — देखें कि किसी भारतीय ब्लॉक में तालाब, नाले और भूजल मौसम के साथ कैसे भरते व सूखते हैं, बारिश की बूँद ढलान पर किस रास्ते बहती है, और 3D में ग्राम सभा के लिए वॉटरशेड प्लानिंग कैसे करें!
+
+मुफ्त और ओपन-सोर्स CoRE Stack Explorer GeoLibre प्लगइन के साथ मासलिया ब्लॉक (दुमका, झारखंड) के वास्तविक ओपन कोर स्टैक डेटा पर इस ट्यूटोरियल में सीखें:
+• पानी के बहाव और रास्ते को लाइव ट्रैक करें: 60 FPS GPU बहती जलधाराएँ (नदियाँ, नाले और नहर), होवर-सिंक DEM रेनड्रॉप ऊँचाई प्रोफ़ाइल और माइक्रो-वॉटरशेड (MWS) प्रवेश व निकास द्वार
+• 3D में जल का भरना और सूखना देखें: पाक्षिक 3D सतही बहाव व भूजल DeltaG (दोहन से मानसूनी रिचार्ज), 3D ऑर्बिटल स्काईलाइन और 1,311 गाँव के तालाबों का खरीफ़-रबी-ज़ायद चक्र
+• भूमि और फसल बदलाव की तुलना करें: 1-क्लिक 10m IndiaSAT LULC स्प्लिट-स्वाइप (2017 बनाम 2024) और क्लिक-टू-इंस्पेक्ट (Plus Code, DIGIPIN व साइट अर्थ)
+• मिनटों में प्लान बनाएं और शेयर करें: स्ट्रेस डायग्नोस्टिक, 5-मॉडल एनआरएम साइट उपयुक्तता, 8 AI असिस्टेंट टूल, शेयर करने योग्य ब्राउज़र डीप लिंक और प्रिंटेबल A4 ग्राम सभा DPR रिपोर्ट
 
 इंस्टॉल और महत्वपूर्ण लिंक:
 • ऑफिशियल जियोलिब्रे प्लगइन कैटलॉग (GeoLibre Manage Plugins में "CoRE Stack Explorer" खोजें): https://plugins.geolibre.app/catalog/geolibre-corestack/
