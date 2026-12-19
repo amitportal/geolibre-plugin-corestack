@@ -1596,9 +1596,9 @@ CoRE Stack GeoLibre Plugin — Watch Water Fill & Dry, Track Flow & Plan Watersh
 
 ### Description
 ```text
-Watch ponds, streams, and groundwater fill up and dry out across seasons, track how rain and water move downhill across a landscape, compare multi-year crop and land-use changes, and plan Indian watersheds — all in live 3D right inside your web browser with zero GIS installation, zero API keys, and zero coding!
+Watch ponds, streams, and groundwater fill up and dry out across seasons, track how rain and water move downhill across a landscape, compare multi-year crop and land-use changes, and plan Indian watersheds — all in live 3D right inside your web browser, without installing any GIS software, writing code, or painstakingly gathering and cleaning data!
 
-Using the free, open-source CoRE Stack Explorer plugin for GeoLibre on real CoRE Stack data for Masalia Block (Dumka, Jharkhand), this walkthrough shows how to:
+Using the free, open-source CoRE Stack Explorer plugin for GeoLibre on real CoRE Stack data for Masalia Block (Dumka, Jharkhand), this guide shows how to:
 • Watch water arrive, move & change over time: 60 FPS GPU flowing streams/rivers/canals, hover-synced DEM Raindrop elevation profiles, and micro-watershed (MWS) entry/exit pour gates
 • See landscapes fill up & dry out in 3D: fortnightly 3D Runoff & Groundwater DeltaG (overdraft to monsoon recharge), 3D orbital indicator skylines, and 1,311 seasonal village ponds (Kharif, Rabi & Zaid)
 • Compare land & crop shifts: 1-click 10m IndiaSAT LULC Split-Swipe (2017 vs 2024) and click-to-inspect Plus Code / DIGIPIN socio-ecological meaning
@@ -1606,18 +1606,18 @@ Using the free, open-source CoRE Stack Explorer plugin for GeoLibre on real CoRE
 
 Install & Links:
 • Official GeoLibre Plugins Catalog (search "CoRE Stack Explorer" in GeoLibre Manage Plugins): https://plugins.geolibre.app/catalog/geolibre-corestack/
-• Open GeoLibre Web (Zero Install): https://web.geolibre.app
+• Open GeoLibre Web (No Installation Required): https://web.geolibre.app
 • GitHub Repository, Illustrated Tutorial & Real Masalia DPR/CSV Samples: https://github.com/amitportal/geolibre-plugin-corestack
 • Latest Release ZIP: https://github.com/amitportal/geolibre-plugin-corestack/releases/latest
 • CoRE Stack Open Platform: https://core-stack.org
-• Companion CoRE Stack Explorer for QGIS Tutorials: https://youtu.be/G5NcRLMTEKs (EN) | https://youtu.be/7KT8Ih-ug1g (HI)
+• Companion CoRE Stack Explorer QGIS Plugin Tutorials: https://youtu.be/G5NcRLMTEKs (EN) | https://youtu.be/7KT8Ih-ug1g (HI)
 
 Chapters:
 {en_ch_block}
 
 Open-Source & Governance:
 • Plugin Code: GNU AGPL-3.0-or-later (Author: Amit Kumar)
-• CoRE Stack Secondary Datasets: CC-BY-4.0 / CC-BY-SA-4.0
+• CoRE Stack Datasets: CC-BY-4.0 / CC-BY-SA-4.0
 • Community Data Governance: Primary village datasets remain owned and governed by respective Gram Sabhas.
 ```
 
@@ -1637,9 +1637,9 @@ CoRE Stack GeoLibre प्लगइन — पानी भरते-सूख�
 
 ### Description
 ```text
-सीधे अपने वेब ब्राउज़र में — बिना किसी भारी GIS सॉफ्टवेयर, बिना API कुंजी और बिना कोडिंग के — देखें कि किसी भारतीय ब्लॉक में तालाब, नाले और भूजल मौसम के साथ कैसे भरते व सूखते हैं, बारिश की बूँद ढलान पर किस रास्ते बहती है, और 3D में ग्राम सभा के लिए वॉटरशेड प्लानिंग कैसे करें!
+सीधे अपने वेब ब्राउज़र में — बिना कोई GIS सॉफ्टवेयर इंस्टॉल किए, बिना कोडिंग और बिना डेटा इकट्ठा व साफ़ करने की झंझट के — देखें कि किसी भारतीय ब्लॉक में तालाब, नाले और भूजल मौसम के साथ कैसे भरते व सूखते हैं, बारिश की बूँद ढलान पर किस रास्ते बहती है, और 3D में ग्राम सभा के लिए वॉटरशेड प्लानिंग कैसे करें!
 
-मुफ्त और ओपन-सोर्स CoRE Stack Explorer GeoLibre प्लगइन के साथ मासलिया ब्लॉक (दुमका, झारखंड) के वास्तविक ओपन कोर स्टैक डेटा पर इस ट्यूटोरियल में सीखें:
+मुफ्त और ओपन-सोर्स CoRE Stack Explorer GeoLibre प्लगइन के साथ मासलिया ब्लॉक (दुमका, झारखंड) के वास्तविक ओपन कोर स्टैक डेटा पर इस गाइड में सीखें:
 • पानी के बहाव और रास्ते को लाइव ट्रैक करें: 60 FPS GPU बहती जलधाराएँ (नदियाँ, नाले और नहर), होवर-सिंक DEM रेनड्रॉप ऊँचाई प्रोफ़ाइल और माइक्रो-वॉटरशेड (MWS) प्रवेश व निकास द्वार
 • 3D में जल का भरना और सूखना देखें: पाक्षिक 3D सतही बहाव व भूजल DeltaG (दोहन से मानसूनी रिचार्ज), 3D ऑर्बिटल स्काईलाइन और 1,311 गाँव के तालाबों का खरीफ़-रबी-ज़ायद चक्र
 • भूमि और फसल बदलाव की तुलना करें: 1-क्लिक 10m IndiaSAT LULC स्प्लिट-स्वाइप (2017 बनाम 2024) और क्लिक-टू-इंस्पेक्ट (Plus Code, DIGIPIN व साइट अर्थ)
@@ -1647,11 +1647,11 @@ CoRE Stack GeoLibre प्लगइन — पानी भरते-सूख�
 
 इंस्टॉल और महत्वपूर्ण लिंक:
 • ऑफिशियल जियोलिब्रे प्लगइन कैटलॉग (GeoLibre Manage Plugins में "CoRE Stack Explorer" खोजें): https://plugins.geolibre.app/catalog/geolibre-corestack/
-• जियोलिब्रे वेब खोलें (बिना इंस्टॉल): https://web.geolibre.app
+• जियोलिब्रे वेब खोलें (इंस्टॉलेशन की ज़रूरत नहीं): https://web.geolibre.app
 • गिटहब रिपॉज़िटरी, ट्यूटोरियल और मासलिया सैंपल रिपोर्ट (HTML/CSV): https://github.com/amitportal/geolibre-plugin-corestack
 • लेटेस्ट रिलीज़ ज़िप डाउनलोड: https://github.com/amitportal/geolibre-plugin-corestack/releases/latest
 • कोर स्टैक ओपन प्लेटफ़ॉर्म: https://core-stack.org
-• QGIS के लिए CoRE Stack Explorer ट्यूटोरियल: https://youtu.be/7KT8Ih-ug1g (हिंदी) | https://youtu.be/G5NcRLMTEKs (EN)
+• QGIS प्लगइन के लिए CoRE Stack Explorer ट्यूटोरियल: https://youtu.be/7KT8Ih-ug1g (हिंदी) | https://youtu.be/G5NcRLMTEKs (EN)
 
 अध्याय (Chapters):
 {hi_ch_block}
